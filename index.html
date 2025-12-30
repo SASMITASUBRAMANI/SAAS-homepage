@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern SaaS Homepage</title>
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  background: rgba(2, 6, 23, 0.75);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+nav a {
+  color: #cbd5f5;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #38bdf8;
+  color: #020617;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #38bdf8;
+  border: none;
+  color: #020617;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 80px 40px;
+}
+
+.feature-card {
+  background: rgba(2, 6, 23, 0.85);
+  padding: 30px;
+  border-radius: 16px;
+  width: 260px;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.feature-card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="brand">NexaCloud</div>
+  <nav>
+    <a href="#">Product</a>
+    <a href="#">Solutions</a>
+    <a href="#">Pricing</a>
+    <a href="#">Contact</a>
+    <button class="nav-btn">Get Started</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Power Your Business with Smart SaaS</h1>
+    <p>All-in-one cloud platform to build, deploy, and scale your applications effortlessly.</p>
+    <div class="hero-buttons">
+      <button class="primary">Start Free Trial</button>
+      <button class="secondary">View Demo</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-card">
+    <h3>Cloud Native</h3>
+    <p>Highly scalable and optimized cloud infrastructure.</p>
+  </div>
+
+  <div class="feature-card">
+    <h3>Secure Platform</h3>
+    <p>Enterprise-grade security with data encryption.</p>
+  </div>
+
+  <div class="feature-card">
+    <h3>Analytics</h3>
+    <p>Real-time insights to monitor performance.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 NexaCloud. All rights reserved.
+</footer>
+
+</body>
+</html>
